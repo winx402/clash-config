@@ -1,0 +1,22 @@
+# Grok / xAI / Grok Build - supplemental Surge rules for X (Twitter)
+# Import with the same policy as the Blackmatrix7 Twitter ruleset.
+# That ruleset already covers grok.com, x.com, twitter.com and twimg.com.
+#
+# https://docs.grok.com/x-subscription/sign-in-domains
+# https://docs.grok.com/build/agents-window/enterprise/network-configuration
+# https://github.com/v2fly/domain-list-community/blob/master/data/xai
+
+# Grok accounts, xAI APIs and content
+DOMAIN-SUFFIX,spacexsi.com
+DOMAIN-SUFFIX,x.ai
+DOMAIN-SUFFIX,grokusercontent.com
+DOMAIN-SUFFIX,grokipedia.com
+DOMAIN-SUFFIX,grokbot.com
+
+# Grok Build (Cursor) browser sign-in, SDK polling, assets and hosted agents
+# Match auth.cursor.com by its original name even when it aliases a grok.com host.
+DOMAIN-SUFFIX,cursor.com
+DOMAIN-SUFFIX,cursor.sh
+DOMAIN-SUFFIX,cursor-cdn.com
+DOMAIN-SUFFIX,cursorapi.com
+DOMAIN-SUFFIX,cursorvm.com
